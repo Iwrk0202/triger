@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cgaqc2lgappd1"]
+
+[ext_resource type="Script" uid="uid://dtyd5v5l7llx2" path="res://game_scene.gd" id="1_mlf6e"]
+[ext_resource type="Script" uid="uid://btrqt5qjsqog1" path="res://map_renderer.gd" id="2_po0ka"]
+
+[node name="Node3D" type="Node3D" unique_id=1508400016]
+script = ExtResource("1_mlf6e")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=51295827]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1138371525]
+
+[node name="MapRenderer" type="Node3D" parent="." unique_id=294591636]
+script = ExtResource("2_po0ka")

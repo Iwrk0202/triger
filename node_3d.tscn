@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cwahrnqhsckkm"]
+
+[ext_resource type="Script" uid="uid://btrqt5qjsqog1" path="res://map_renderer.gd" id="1_a202f"]
+
+[node name="Node3D" type="Node3D" unique_id=1756630413]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2102112294]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1169840517]
+
+[node name="MapRenderer" type="Node3D" parent="." unique_id=707918480]
+script = ExtResource("1_a202f")
